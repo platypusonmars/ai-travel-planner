@@ -1,5 +1,7 @@
 # AI Travel Planner
 
+> **This repo has moved.** The code now lives in [youtube-tutorials/ai-travel-planner](https://github.com/platypusonmars/youtube-tutorials/tree/main/ai-travel-planner). This repo is archived.
+
 A full-stack travel planner for remote workers. It generates structured day-by-day itineraries with OpenAI and stores saved trips in PostgreSQL.
 
 ## Run with Docker
